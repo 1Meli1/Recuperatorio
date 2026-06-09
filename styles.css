@@ -1,0 +1,73 @@
+body{
+
+    background:#000000;
+    font-family:Arial;
+}
+
+
+.container{
+
+    width:400px;
+    margin:50px auto;
+    background:rgb(12, 12, 12);
+    padding:30px;
+    border-radius:30px;
+}
+
+
+h1{
+
+text-align:center;
+color: #d17d84;
+
+}
+
+
+label{
+
+display:block;
+margin-top:12px;
+color: #ffffff;
+
+}
+
+
+select,input{
+
+width:100%;
+padding:8px;
+border-radius: 30px;
+
+}
+
+
+p{
+
+color:red;
+font-size:14px;
+
+}
+
+
+button{
+
+margin-top:20px;
+width:100%;
+padding:12px;
+background:#d17d84;
+color:white;
+border:none;
+border-radius:16px;
+cursor:pointer;
+
+}
+
+
+#resultado{
+
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+margin-top:20px;
+background:#eee;
+padding:15px;
+
+}

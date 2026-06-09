@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva de vuelos</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Reserva de Vuelo</h1>
+
+        <form id="formulario">
+            
+            <label>Tipo de viaje</label>
+            <select id="tipo">
+                <option value="">Seleccione</option>
+                <option value="ida">Ida</option>
+                <option value="idaVuelta">Ida y Vuelta</option>
+            </select>
+            <p id="errorTipo"></p>
+            
+            <label>Origen</label>
+            <select id="origen">
+                <option value="">Seleccione</option>
+                <option>Salta</option>
+                <option>Buenos Aires</option>
+                <option>Córdoba</option>
+                <option>Mendoza</option>
+            </select>
+            <p id="errorOrigen"></p>
+            
+            <label>Destino</label>
+            <select id="destino">
+                <option value="">Seleccione</option>
+                <option>Salta</option>
+                <option>Buenos Aires</option>
+                <option>Córdoba</option>
+                <option>Mendoza</option>
+            </select>
+            <p id="errorDestino"></p>
+            
+            <label>Partida</label>
+            <input type="date" id="partida">
+            <p id="errorPartida"></p>
+            <label>Regreso</label>
+            <input type="date" id="regreso">
+            <p id="errorRegreso"></p>
+            
+            <label>Clase</label>
+            <select id="clase">
+                <option value="">Seleccione</option>
+                <option>Economy</option>
+                <option>Premium Economy</option>
+                <option>Bussines</option>
+            </select>
+            <p id="errorClase"></p>
+            
+            <label>Adultos (+12 años)</label>
+            <select id="adultos">
+                <option value="">Cantidad</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+            </select>
+            <p id="errorAdultos"></p>
+            
+            <label>Niños (2 a 11 años)</label>
+            <select id="ninos">
+                <option value="0">0</option>
+                <option>1</option>
+                <option>2</option>
+            </select>
+            
+            <label>Bebés (0-23 meses)</label>
+            <select id="bebes">
+                <option value="0">0</option>
+                <option>1</option>
+                <option>2</option>
+            </select>
+            
+            <br>
+            
+            <button type="submit"> Confirmar reserva </button>
+</form>
+
+<div id="resultado"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
